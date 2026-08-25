@@ -5,4 +5,7 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   base: '/Potter-Wheel/',
   plugins: [react(), tailwindcss()],
+  build: {
+    modulePreload: false,
+  },
 })
